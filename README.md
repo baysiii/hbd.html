@@ -1,4 +1,4 @@
-#hbd.html
+
 <!DOCTYPE html>
 <html lang="mn">
 <head>
